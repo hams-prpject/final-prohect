@@ -1,0 +1,13 @@
+<svg width="294" height="56" viewBox="0 0 294 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="55" height="55" rx="27.5" stroke="#C0D0E5"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M26 22L26 25C26 25.7286 25.8052 26.4117 25.4649 27L37 27V29L25.4649 29C25.8052 29.5883 26 30.2714 26 31L26 34H24L24 31C24 29.896 23.1055 29.0009 22.0017 29C22.0011 29 22.0006 29 22 29L19 29V27L22 27C23.1046 27 24 26.1046 24 25L24 22H26Z" fill="#C0D0E5"/>
+<rect x="76" y="24" width="46" height="8" rx="4" fill="#0070FA"/>
+<rect x="130" y="24" width="8" height="8" rx="4" fill="#C0D0E5"/>
+<rect x="146" y="24" width="8" height="8" rx="4" fill="#C0D0E5"/>
+<rect x="162" y="24" width="8" height="8" rx="4" fill="#C0D0E5"/>
+<rect x="178" y="24" width="8" height="8" rx="4" fill="#C0D0E5"/>
+<rect x="194" y="24" width="8" height="8" rx="4" fill="#C0D0E5"/>
+<rect x="210" y="24" width="8" height="8" rx="4" fill="#C0D0E5"/>
+<rect x="238.5" y="0.5" width="55" height="55" rx="27.5" stroke="#C0D0E5"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M270 22L270 25C270 26.1046 270.895 27 272 27L275 27V29L272 29C271.999 29 271.999 29 271.998 29C270.895 29.0009 270 29.896 270 31L270 34H268L268 31C268 30.2714 268.195 29.5883 268.535 29L257 29V27L268.535 27C268.195 26.4117 268 25.7286 268 25L268 22H270Z" fill="#C0D0E5"/>
+</svg>
